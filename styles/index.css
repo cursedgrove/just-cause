@@ -36,3 +36,10 @@ h1 {
     color: white;
     text-align: center;
 }
+
+p {
+    color: white;
+    padding: none;
+    text-align: center;
+    font-size: xx-large;
+}
